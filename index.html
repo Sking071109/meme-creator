@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Meme Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Meme Generator</h1>
+
+<div class="meme-container">
+  <p id="textoArriba" class="texto texto-arriba">TEXTO SUPERIOR</p>
+
+  <img 
+    id="imagenMeme"
+    src="https://i.imgflip.com/1bij.jpg"
+    alt="Meme"
+  >
+
+  <p id="textoAbajo" class="texto texto-abajo">TEXTO INFERIOR</p>
+</div>
+
+<div class="controles">
+  <input type="text" id="inputArriba" placeholder="Texto superior">
+  <input type="text" id="inputAbajo" placeholder="Texto inferior">
+
+  <button id="btnCambiar">Cambiar meme</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
